@@ -3,5 +3,4 @@
 #subscription-userinfo: expire=151400523600
 #support-url: https://t.me/kyklavpn
 
-vless://aae9008c-fb9d-4c1a-8985-5137858c3a83@185.229.9.238:49000?security=reality&sni=delpress.ru&fp=qq&pbk=RTGhqzswF8dM7bcApvmM3CvwgNWCU6RVLsImQ80iCzE&type=grpc&serviceName=delivery.v1.Stream&mode=gun#%F0%9F%87%AA%F0%9F%87%BA%20%F0%9F%8C%8D%20%E2%80%A2%20%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%E2%80%A2%201
-vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?encryption=none&security=reality&sni=87.242.95.122&fp=firefox&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08&type=grpc&mode=gun&authority=&serviceName=%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch#%F0%9F%87%AA%F0%9F%87%BA%20%F0%9F%8C%8D%20%E2%80%A2%20%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%E2%80%A2%202
+vless://a88ea8bf-7001-4e29-a9bb-379f6778195c@87.242.95.122:443?encryption=none&security=reality&sni=87.242.95.122&fp=firefox&pbk=Ju_5v-rynUwHXyMxi6hW_mYtS6VhKVKXIS_hETsVVE4&sid=1a90ff47cb2e6d08&type=grpc&mode=gun&authority=&serviceName=%2Fv1%2Fsegment%2F9f3c1a7be04d2856%2FTun%7CFetch#%F0%9F%87%AA%F0%9F%87%BA%20%F0%9F%8C%8D%20%E2%80%A2%20%D0%A3%D0%BD%D0%B8%D0%B2%D0%B5%D1%80%D1%81%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9%20%E2%80%A2%201
